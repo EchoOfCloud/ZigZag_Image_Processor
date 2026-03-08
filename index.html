@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZigZag图片还原</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>ZigZag之字形图片编码和解码</h1>
+            <button id="about-btn">关于</button>
+        </div>
+        <div class="upload-section">
+            <input type="file" id="image-upload" accept="image/*">
+            <button id="encode-btn">ZigZag编码</button>
+            <button id="decode-btn">ZigZag解码</button>
+        </div>
+        <div class="image-container">
+            <div class="image-section">
+                <h2>原始图片</h2>
+                <img id="original-image" src="A.png" alt="原始图片">
+            </div>
+            <div class="image-section">
+                <h2>转换后图片</h2>
+                <canvas id="result-canvas"></canvas>
+                <button id="download-btn">下载图片</button>
+            </div>
+        </div>
+    </div>
+    <!-- 关于弹窗 -->
+    <div id="about-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>关于项目</h2>
+            <p>作者：EchoOfCloud</p>
+            <p>项目地址：<a href="https://github.com/EchoOfCloud/ZigZag_Image_Processor" target="_blank">https://github.com/EchoOfCloud/ZigZag_Image_Processor</a></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
